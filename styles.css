@@ -1,0 +1,104 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #111;
+  background: #f3f6fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+}
+
+header {
+  margin-bottom: 1rem;
+}
+
+main {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(240px, 1fr));
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #dbe4ef;
+  border-radius: 10px;
+  padding: 0.9rem;
+}
+
+.controls {
+  align-self: start;
+}
+
+.viewer {
+  grid-column: span 3;
+}
+
+.row {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+label {
+  display: block;
+  margin: 0.4rem 0;
+  font-size: 0.95rem;
+}
+
+input,
+select,
+button {
+  margin-top: 0.2rem;
+}
+
+button {
+  margin-right: 0.5rem;
+}
+
+.info {
+  background: #f4f8ff;
+  border: 1px solid #d9e7ff;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #505868;
+}
+
+.hidden {
+  display: none;
+}
+
+#canvasWrap {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid #dbe4ef;
+  overflow: auto;
+}
+
+#pdfCanvas,
+#overlayCanvas {
+  display: block;
+}
+
+#overlayCanvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+pre {
+  white-space: pre-wrap;
+  background: #0b1220;
+  color: #d1def8;
+  padding: 0.7rem;
+  border-radius: 8px;
+}
